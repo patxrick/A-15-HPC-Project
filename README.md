@@ -1,10 +1,5 @@
 # A15 Real-Time Disaster Response Summarization using LLM with HPC
 
-## Team Members
-- **Harikrishna S** - CB.AI.U4AID23011  
-- **Deepak Kumar** - CB.AI.U4AID23012  
-- **Somavaram J Rishika** - CB.AI.U4AID23038  
-
 ## Overview
 A high-performance computing (HPC)-enabled, AI-powered system designed to:
 - Ingest real-time disaster data from multiple APIs in parallel  
